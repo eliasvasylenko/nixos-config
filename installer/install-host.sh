@@ -3,7 +3,7 @@ usage() {
 Usage: install-host <host> <target> [nixos-anywhere-args...]
 
 Install a host from this flake onto a running installer over SSH.
-Example: install-host clear-air-turbulence nixos@192.168.10.20
+Example: install-host playful-panda nixos@192.168.10.20
 EOF
 }
 

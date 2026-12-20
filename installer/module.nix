@@ -24,6 +24,8 @@ in
     "sdhci"
     "sdhci_acpi"
     "sdhci_pci"
+    "nvme"
+    "ahci"
   ];
 
   # Ethernet: NetworkManager DHCP (stock installer).
@@ -57,7 +59,8 @@ in
   services.getty.helpLine = lib.mkAfter ''
 
     SSH is enabled (ethernet DHCP, or autoconnect to home Wi-Fi).
-    Log in as nixos or root with your key, then from the laptop:
+    Log in as nixos or root with your key, then from floppy-rabbit:
+      lsblk   # confirm the target disk (nvme0n1 vs sda)
       install-host <hostname> nixos@<this-host>
   '';
 }
