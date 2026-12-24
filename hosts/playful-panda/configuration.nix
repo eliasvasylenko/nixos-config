@@ -23,7 +23,7 @@ in
 
     ../../system/base.nix
     ../../system/fonts.nix
-    ../../system/networking/wireless/roaming.nix
+    ../../system/networking/wireless/networkmanager-home.nix
 
     ../../services/pipewire.nix
     ../../services/ssh.nix
@@ -115,7 +115,20 @@ in
     supertux
     supertuxkart
     srb2kart
+    srb2
+    supermariowar
+    teeworlds
+    chromium-bsu
     extremetuxracer
+    stuntrally
+    trigger
+    neverball
+    trackballs
+    pinball
+    bzflag
+    scorched3d
+    astromenace
+    mindustry
     pingus
     four-in-a-row
     gnome-nibbles

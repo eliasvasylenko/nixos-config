@@ -68,5 +68,8 @@
 
   services.libinput.enable = true;
 
+  # stateVersion 22.11 still selects postgresql_14, which nixpkgs removed.
+  services.postgresql.package = pkgs.postgresql_18;
+
   system.stateVersion = "22.11";
 }
